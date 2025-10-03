@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>{{ doctor.name }}'s Dashboard</h2>
+<table border="1">
+    <tr><th>Patient</th><th>Email</th><th>Date</th><th>Slot</th></tr>
+    {% for appt in appointments %}
+    <tr>
+        <td>{{ appt.patient_name }}</td>
+        <td>{{ appt.patient_email }}</td>
+        <td>{{ appt.date }}</td>
+        <td>{{ appt.slot }}</td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}
