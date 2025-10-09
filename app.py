@@ -27,8 +27,8 @@ login_manager.login_view = "login"
 app.config["MAIL_SERVER"] = 'smtp.gmail.com'
 app.config["MAIL_PORT"] = 587
 app.config["MAIL_USE_TLS"] = True
-app.config["MAIL_USERNAME"] = 'rajagokilavivek@gmail.com'
-app.config["MAIL_PASSWORD"] = 'qpdz nvas kzog akif'  # Gmail App Password
+app.config["MAIL_USERNAME"] = 'rajagokilavivek@gmail.com'  # 👈 Replace with your Gmail
+app.config["MAIL_PASSWORD"] = 'ceze qnzz feid zqpx'      # 👈 Gmail App Password (not normal password)
 app.config["MAIL_DEFAULT_SENDER"] = 'Clinic <rajagokilavivek@gmail.com>'
 mail = Mail(app)
 
